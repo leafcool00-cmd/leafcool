@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LeafCool — Natural Cooling Sheet</title>
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f6fff7;
+      color:#1f3a1f;
+      line-height:1.5;
+    }
+    header {
+      padding:20px;
+      background:linear-gradient(90deg,#e8f5e9,#c8e6c9);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+    header h1 {margin:0;font-size:28px;color:#2e7d32}
+    header p {margin:0;font-size:14px;color:#4a6b4a}
+    .wrap {max-width:1000px;margin:0 auto;padding:20px}
+    h2 {color:#2e7d32}
+    .card {
+      background:#fff;
+      padding:18px;
+      margin:16px 0;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:12px;
+    }
+    .feature {
+      background:#fafffa;
+      padding:14px;
+      border-radius:10px;
+      border:1px solid #dcedc8;
+    }
+    footer {
+      margin-top:30px;
+      padding:20px;
+      text-align:center;
+      font-size:14px;
+      color:#555;
+      background:#e8f5e9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>LeafCool</h1>
+      <p>Natural Cooling • Reusable • Eco-Friendly</p>
+    </div>
+    <div>
+      <strong>Price:</strong> ₹70     </div>
+  </header>
+
+  <div class="wrap">
+    <section class="card">
+      <h2>About LeafCool</h2>
+      <p><strong>LeafCool</strong> is a natural, reusable cooling sheet designed for fever relief, heatstroke, and summer comfort. 
+      Made from eco-friendly fabric like muslin or banana fiber, and filled with an aloe-based herbal gel, it provides safe, affordable, and sustainable cooling.</p>
+    </section>
+
+    <section class="card">
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="feature"><h3>🌱 Natural</h3><p>Plant-based fabric and herbal gel — safe for skin and eco-friendly.</p></div>
+        <div class="feature"><h3>♻ Reusable</h3><p>Each sheet can be used 10–15 times, reducing waste and saving money.</p></div>
+        <div class="feature"><h3>❄ Cooling Relief</h3><p>Refrigerate for 20–30 minutes and enjoy 1–2 hours of soothing coolness.</p></div>
+        <div class="feature"><h3>🌍 Sustainable</h3><p>Biodegradable design helps reduce plastic medical waste.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How It Works</h2>
+      <ol>
+        <li>Refrigerate for 20–30 minutes.</li>
+        <li>Apply gently on forehead, neck, or arms.</li>
+        <li>Enjoy natural cooling relief for 1–2 hours.</li>
+        <li>Clean with damp cloth, sun-dry, and reuse up to 15 times.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Who Can Benefit</h2>
+      <ul>
+        <li>Families managing fever & heat relief at home</li>
+        <li>Hospitals & clinics for patient care</li>
+        <li>Schools for first-aid kits</li>
+        <li>Outdoor workers needing heat protection</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>📧 Email: <a href="mailto:leafcool00@gmail.com">leafcool00@gmail.com</a></p>
+      <p>📞 Phone: +91-XXXXXXXXXX</p>
+      <p><strong>For orders, please contact us on email.</strong></p>
+    </section>
+  </div>
+
+  <footer>
+    © LeafCool — Natural Cooling, Anytime, Anywhere
+  </footer>
+</body>
+</html>
